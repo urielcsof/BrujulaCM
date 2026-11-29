@@ -1,0 +1,6 @@
+{
+  "name": "Brújula CM — Planificador Estratégico de Community Management",
+  "description": "Aplicación web 100% local para diagnosticar, diseñar estrategias y planes de acción de Community Management y exportar reportes ejecutivos en PDF y Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

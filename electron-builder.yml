@@ -1,0 +1,52 @@
+appId: com.brujulacm.desktop
+productName: Brujula CM
+copyright: Copyright © 2026 Brújula CM
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - electron/**/*
+  - build/icon.png
+  - package.json
+asar: true
+win:
+  icon: build/icon.png
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Brujula CM
+  artifactName: Brujula-CM-Setup-${version}.${ext}
+portable:
+  artifactName: Brujula-CM-Portable-${version}.${ext}
+mac:
+  icon: build/icon.png
+  category: public.app-category.business
+  target:
+    - target: dmg
+      arch:
+        - x64
+        - arm64
+  artifactName: Brujula-CM-${version}-${arch}.${ext}
+linux:
+  icon: build/icon.png
+  category: Office
+  maintainer: Brujula CM <soporte@brujulacm.local>
+  synopsis: Planificador estratégico offline de Community Management
+  target:
+    - target: deb
+      arch:
+        - x64
+    - target: AppImage
+      arch:
+        - x64
+  artifactName: brujula-cm-${version}-${arch}.${ext}
